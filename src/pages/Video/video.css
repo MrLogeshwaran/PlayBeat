@@ -1,0 +1,93 @@
+.video{
+    color: black;
+}
+.Video_Background{
+    height: 100vh;
+    width: auto;
+}
+
+.video_Titale{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 2.5rem;
+}
+.videos_list{
+    display: flex;
+    justify-content: center;
+    font-weight: 700;
+    color:gold;
+    padding-bottom: 8rem;
+}
+
+.scroll_videos{
+    height: 250px;
+    margin: auto;
+    position: relative;
+    width: 90%;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    
+}
+.slide-track{
+    display: flex;
+    width: calc(250px * 18);
+    animation: scroll 40s linear infinite;
+}
+@keyframes scroll{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(calc(-250px * 9));
+    }
+}
+
+.slide{
+    height: 200px;
+    width: 250px;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+}
+img{
+    width: 100%;
+}
+
+
+.scroll_videos::before,
+.scroll_videos::after{
+    background: linear-gradient(to right, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 100%);
+    content:'';
+    height: 100%;
+    position: absolute;
+    width: 15%;
+    z-index: 2;
+}
+
+.scroll_videos::before{
+    left: 0;
+    top: 0;
+}
+
+.scroll_videos::after{
+    right: 0;
+    top: 0;
+    transform: rotateZ(180deg);
+}
+.backs{
+    display: flex;
+    justify-content: center;
+    padding-top: 2.5rem;
+}
+.back{
+    align-content: center;
+    height: 50px;
+    width: 150px;
+    background-color:coral;
+    border: none;
+    color: white;
+    border-radius: 25px;
+}

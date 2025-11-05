@@ -1,0 +1,54 @@
+.Home{
+    display: flex;
+    background-image: url(../../assets/close.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 50.5vw;
+}
+
+.home-logo{
+  font-family: "Bitcount";
+  font-weight: 500;
+  color: black;
+  font-size: 28px;
+  padding: 2.5rem;
+}
+
+.home-logo{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.center{
+display: flex;
+gap: 60px;
+align-items: center;
+margin-left: 13rem;
+}
+.adutos{
+    height: 200px;
+    width: 200px;
+    background-image: url(../../assets/image/music-logo.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+    background-color: #c7baa7;
+}
+.adutos:hover{
+    box-shadow: 15px 15px 15px 15px;
+}
+
+.videos{
+    height: 200px;
+    width: 200px;
+    background-image: url(../../assets/image/movie-logo.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+     border-radius: 30px;
+     background-color: #c7baa7;
+}
+
+.videos:hover{
+    box-shadow: 15px 15px 15px 15px;
+}

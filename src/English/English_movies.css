@@ -1,0 +1,143 @@
+.Tamil_back{
+    display: flex;
+    background-color: #111111;
+    color: white;
+    height: 200vh;
+    width: auto;
+}
+.tamils{
+    display: flex;
+    align-items: center;
+    padding-top: 2rem;
+    gap: 15px;
+    padding-left: 2rem;
+}
+.tamil_title{
+    font-family: "Bitcount";
+    font-size: 29px;
+}
+
+
+
+.actt{
+    font-family: "Gloria Hallelujah";
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: white;
+    text-decoration: underline;
+    margin-left: 2.5rem;
+}
+
+.containerr {
+  display: flex;
+  gap: 60px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  text-align: center;
+  margin-left: 9rem;
+  margin-top: 4rem;
+  padding-bottom: 3.5rem;
+}
+
+.itemm{
+    border-radius: 30px;
+    height: 200px;
+    width: 200px;
+    background-color: white;
+}
+
+.iimg1{
+    background-image: url(../assets/image/CILLIAN_MURPHY.jpg);
+    background-size: cover;
+}
+.iimg2{
+    background-image: url(../assets/image/JOHNNY_DEPP.jpg);
+    background-size: cover;
+}
+.iimg3{
+    background-image: url(../assets/image/CHRIS_EVANS.jpg);
+    background-size: cover;
+}
+.iimg4{
+    background-image: url(../assets/image/LEONARDO_DICAPRIO.jpg);
+    background-size: cover;
+}
+.iimg5{
+    background-image: url(../assets/image/RDJ.jpg);
+    background-size: cover;
+}
+
+
+.iimg11{
+    background-image: url(../assets/image/CHRISTOPHER_NOLAN.jpg);
+    background-size: cover;
+}
+.iimg22{
+    background-image: url(../assets/image/JAMES_CAMERON.jpg);
+    background-size: cover;
+}
+.iimg33{
+    background-image: url(../assets/image/MARTIN_SCORSESE.jpg);
+    background-size: cover;
+}
+.iimg44{
+    background-image: url(../assets/image/QUENTIN_TARANTINO.jpg);
+    background-size: cover;
+}
+.iimg55{
+    background-image: url(../assets/image/DAVID_FINCHER.jpg);
+    background-size: cover;
+}
+
+.iimg66{
+    background-image: url(../assets/image/HORROR_IT.jpg);
+    background-size: cover;
+}
+.Horror{
+    font-size: 29px;
+    font-weight: 900;
+}
+.iimg77{
+    background-image: url(../assets/image/ACTION_Hulk.jpg);
+    background-size: cover;
+}
+.Action{
+    font-size: 29px;
+    font-weight: 900;
+}
+.iimg88{
+    background-image: url(../assets/image/ROMANCE_Titanic.jpg);
+    background-size: cover;
+}
+.Romance{
+    font-size: 29px;
+    font-weight: 900;
+}
+.iimg99{
+    background-image: url(../assets/image/COMEDY_Mask.jpg);
+    background-size: cover;
+}
+.Comedy{
+    font-size: 29px;
+    font-weight: 900;
+}
+.iimg00{
+    background-image: url(../assets/image/SCIENCE_FICTION_Alita.jpg);
+    background-size: cover;
+}
+.science_fiction{
+    font-size: 29px;
+    font-weight: 900;
+}
+
+
+.slied_Icon{
+    padding-top: 5rem;
+    padding-left: 4rem;
+    padding-bottom: 4rem;
+}
+
+.slied_Icon img{
+    height: 80px;
+    width: 100px;
+}

@@ -1,0 +1,143 @@
+.Tamil_back{
+    display: flex;
+    background-color: #111111;
+    color: white;
+    height: 200vh;
+    width: auto;
+}
+.tamils{
+    display: flex;
+    align-items: center;
+    padding-top: 2rem;
+    gap: 15px;
+    padding-left: 2rem;
+}
+.tamil_title{
+    font-family: "Bitcount";
+    font-size: 29px;
+}
+
+
+
+.actt{
+    font-family: "Gloria Hallelujah";
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: white;
+    text-decoration: underline;
+    margin-left: 2.5rem;
+}
+
+.containerr {
+  display: flex;
+  gap: 60px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  text-align: center;
+  margin-left: 9rem;
+  margin-top: 4rem;
+  padding-bottom: 3.5rem;
+}
+
+.itemm{
+    border-radius: 30px;
+    height: 200px;
+    width: 200px;
+    background-color: white;
+}
+
+.iim1{
+    background-image: url(../assets/image/Salmaan.jpg);
+    background-size: cover;
+}
+.iim2{
+    background-image: url(../assets/image/NIVINPAULY.jpg);
+    background-size: cover;
+}
+.iim3{
+    background-image: url(../assets/image/FAHADH_FASSIL.jpg);
+    background-size: cover;
+}
+.iim4{
+    background-image: url(../assets/image/TOVINO_THOMAS.jpg);
+    background-size: cover;
+}
+.iim5{
+    background-image: url(../assets/image/NASLEN_K.GAFOOR.jpg);
+    background-size: cover;
+}
+
+
+.iim11{
+    background-image: url(../assets/image/BASIL_JOSEPH.jpg);
+    background-size: cover;
+}
+.iim22{
+    background-image: url(https://celebrityborns.com/admin/assets/images/people/khalid_rahman_390.jpg );
+    background-size: cover;
+}
+.iim33{
+    background-image: url(https://images.filmibeat.com/webp/img/popcorn/profile_photos/gireeshad-20240227173437-43979.jpg);
+    background-size: cover;
+}
+.iim44{
+    background-image: url(https://www.m9.news/wp-content/uploads/2025/01/director-chidambaram.jpg);
+    background-size: cover;
+}
+.iim55{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz_6BJhIMKMeiztj_Ouy-o13-Z5eoNhanC7g&s);
+    background-size: cover;
+}
+
+.iim66{
+    background-image: url(https://static.toiimg.com/photo/102820189.cms);
+    background-size: cover;
+}
+.Horror{
+    font-size: 29px;
+    font-weight: 900;
+}
+.iim77{
+    background-image: url(../assets/image/Mohanlal.jpg);
+    background-size: cover;
+}
+.Action{
+    font-size: 29px;
+    font-weight: 900;
+}
+.iim88{
+    background-image: url(../assets/image/Malayalam_Romantice.jpg);
+    background-size: cover;
+}
+.Romance{
+    font-size: 29px;
+    font-weight: 900;
+}
+.iim99{
+    background-image: url(../assets/image/Malayalam_Comedy.jpg);
+    background-size: cover;
+}
+.Comedy{
+    font-size: 29px;
+    font-weight: 900;
+}
+.iim00{
+    background-image: url(../assets/image/Malayalam_SCIENCE.jpg);
+    background-size: cover;
+}
+.science_fiction{
+    font-size: 29px;
+    font-weight: 900;
+}
+
+
+.slied_Icon{
+    padding-top: 5rem;
+    padding-left: 4rem;
+    padding-bottom: 4rem;
+}
+
+.slied_Icon img{
+    height: 80px;
+    width: 100px;
+}

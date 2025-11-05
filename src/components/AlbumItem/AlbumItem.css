@@ -1,0 +1,24 @@
+.min-img{
+    min-width: 180px;
+    padding: 0.5rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    border-radius: 0.25rem;
+    cursor: pointer;
+}
+.min-img:hover{
+    background-color: #ffffff26;
+}
+.image-items{
+    border-radius: 0.25rem;
+}
+.image-pera-1{
+    font-weight: 700;
+    margin-top: 0.5rem; 
+    margin-bottom: 0.25rem;
+}
+.image-pera-2{
+    color: rgb(226, 232, 240);
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}

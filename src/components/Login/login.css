@@ -1,0 +1,163 @@
+.Login-page{
+    /* background-image: url(../../assets//bg-img.jpg); */
+     background-image: url(../../assets/jema.jpg);
+    background-size: cover;
+    height: 50.5vw;
+    background-attachment: fixed;
+}
+
+.login-p{
+    display: flex;
+    justify-content: center;
+}
+
+.from-containerr{
+    width: 350px;
+    border-radius: 0.75rem;
+    background-color:rgba(229, 232, 238, 0.347) ;
+    padding: 2rem;
+    color: black;
+    margin-top: 10%;
+}
+
+.log{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.title-nam{
+  font-family: "Bitcount";
+  font-weight: 500;
+  color: rgba(167, 139, 250, 9);
+  font-size: 28px;
+}
+
+.titles{
+    text-align: center;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 700;
+}
+
+.fromm{
+    margin-top: 1.5rem;
+}
+
+.input-groupp{
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+.input-groupp label{
+    display: block;
+  /* color: rgba(156, 163, 175, 1); */
+    color: black;
+    margin-bottom: 4px;
+}
+
+.input-groupp input {
+    width: 100%;
+    border-radius: 0.375rem;
+  /* border: 1px solid rgba(55, 65, 81, 1); */
+    border: 1px solid rgb(125, 97, 56);
+    outline: 0;
+  /* background-color: rgba(17, 24, 39, 1); */
+    background-color: rgba(178, 134, 52, 0.514);
+    padding: 0.75rem 1rem;
+  /* color: rgba(243, 244, 246, 1); */
+    color: black;
+}
+
+.input-groupp input:focus{
+    border-color: rgba(167, 139, 250);
+}
+
+.forgott{
+    display: flex;
+    justify-content: flex-end;
+    font-size: 0.75rem;
+    line-height: 1rem;
+  /* color: rgba(156, 163, 175,1); */
+    color: black;
+    margin: 8px 0 14px 0;
+}
+
+.forgott a, .sing a{
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.forgott a:hover, .sing a:hover {
+    text-decoration: underline rgba(167, 139, 250, 1);
+}
+
+.Login{
+    display: block;
+    width: 100%;
+    background-color: rgba(167, 139, 250, 1);
+  /* background-color: lightgreen; */
+    padding: 0.75rem;
+    text-align: center;
+  /* color: rgba(17, 24, 39, 1); */
+    color: black;
+    border: none;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.kup{
+    color: black;
+}
+
+.social-messagee{
+    display: flex;
+    align-items: center;
+    padding-top: 1rem;
+}
+
+.linee{
+    height: 1px;
+    flex: 1 1 0%;
+    background-color: rgb(255, 255, 255);
+}
+
+.social-messagee .messagee{
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  /* color: rgba(156, 163, 175, 1); */
+    color: black;
+}
+
+.social-iconss {
+    display: flex;
+    justify-content: center;
+}
+
+.social-iconss .iconn {
+    border-radius: 0.125rem;
+    padding: 0.75rem;
+    border: none;
+    background-color: transparent;
+    margin-left: 8px;
+}
+
+
+
+.social-iconss .iconn svg {
+    height: 1.25rem;
+    width: 1.25rem;
+    fill: #fff;
+}
+
+.sing{
+    margin-top: 15px;
+     text-align: center;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: rgb(213, 217, 223);
+}

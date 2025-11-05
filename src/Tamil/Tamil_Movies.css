@@ -1,0 +1,143 @@
+.Tamil_back{
+    display: flex;
+    background-color: #111111;
+    color: white;
+    height: 200vh;
+    width: auto;
+}
+.tamils{
+    display: flex;
+    align-items: center;
+    padding-top: 2rem;
+    gap: 15px;
+    padding-left: 2rem;
+}
+.tamil_title{
+    font-family: "Bitcount";
+    font-size: 29px;
+}
+
+
+
+.actt{
+    font-family: "Gloria Hallelujah";
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: white;
+    text-decoration: underline;
+    margin-left: 2.5rem;
+}
+
+.containerr {
+  display: flex;
+  gap: 60px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  text-align: center;
+  margin-left: 9rem;
+  margin-top: 4rem;
+  padding-bottom: 3.5rem;
+}
+
+.itemm{
+    border-radius: 30px;
+    height: 200px;
+    width: 200px;
+    background-color: white;
+}
+
+.immg1{
+    background-image: url(../assets/image/surya.jpg);
+    background-size: cover;
+}
+.immg2{
+    background-image: url(../assets/image/vikram.jpg);
+    background-size: cover;
+}
+.immg3{
+    background-image: url(../assets/image/Rajinikandh.jpg);
+    background-size: cover;
+}
+.immg4{
+    background-image: url(../assets/image/Kamall.jpg);
+    background-size: cover;
+}
+.immg5{
+    background-image: url(../assets/image/Karthi.jpg);
+    background-size: cover;
+}
+
+
+.immg11{
+    background-image: url(../assets/image/Loki.jpg);
+    background-size: cover;
+}
+.immg22{
+    background-image: url(../assets/image/Atlee.jpg);
+    background-size: cover;
+}
+.immg33{
+    background-image: url(../assets/image/Manirathinam.jpg);
+    background-size: cover;
+}
+.immg44{
+    background-image: url(../assets/image/Murugadoss.jpg);
+    background-size: cover;
+}
+.immg55{
+    background-image: url(../assets/image/Shankar.jpg);
+    background-size: cover;
+}
+
+.immg66{
+    background-image: url(../assets/image/HORROR.jpg);
+    background-size: cover;
+}
+.Horror{
+    font-size: 29px;
+    font-weight: 900;
+}
+.immg77{
+    background-image: url(../assets/image/ACTION.jpg);
+    background-size: cover;
+}
+.Action{
+    font-size: 29px;
+    font-weight: 900;
+}
+.immg88{
+    background-image: url(../assets/image/ROMANCE.jpg);
+    background-size: cover;
+}
+.Romance{
+    font-size: 29px;
+    font-weight: 900;
+}
+.immg99{
+    background-image: url(../assets/image/COMEDY.jpg);
+    background-size: cover;
+}
+.Comedy{
+    font-size: 29px;
+    font-weight: 900;
+}
+.immg00{
+    background-image: url(../assets/image/SCIENCE.jpg);
+    background-size: cover;
+}
+.science_fiction{
+    font-size: 29px;
+    font-weight: 900;
+}
+
+
+.slied_Icon{
+    padding-top: 5rem;
+    padding-left: 4rem;
+    padding-bottom: 4rem;
+}
+
+.slied_Icon img{
+    height: 80px;
+    width: 100px;
+}

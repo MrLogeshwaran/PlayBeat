@@ -1,0 +1,63 @@
+.vijayBG{
+    background-color: #111111;
+    height: 120vh;
+    width: auto;
+    color:white ;
+}
+
+.logoInfo{
+    display: flex;
+    align-items: center;
+    padding-top:1.5rem;
+    padding-bottom:2.5rem;
+    padding-left: 1.5rem;
+    gap: 15px;
+    font-family: "Bitcount";
+}
+.logoInfo img{
+    height: 100px;
+    width: 100px;
+}
+.act_Side{
+    border-radius: 10px;
+}
+.infos{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    max-width: 80rem;
+    padding-left: 20rem;
+    padding-bottom:4rem;
+}
+.info img{
+    height: 200px;
+    width: 150px;
+}
+.music{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    color: #f1f1f1;
+    justify-content: center;
+    padding-bottom: 15px;
+}
+
+.slied_Idon{
+    padding-top: 25px;
+    padding-left: 4rem;
+}
+
+.vijay_Audio{
+    display: flex;
+    justify-content: center;
+}
+
+.tables{
+    display: block;
+    align-items: center;
+}
+
+.slied_Idon img{
+    height: 80px;
+    width: 100px;
+}

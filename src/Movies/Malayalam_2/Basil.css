@@ -1,0 +1,22 @@
+.Chiyan_vikramm{
+    background-color: #111111;
+    height: 240vh;
+    width: auto;
+    color:white ;
+}
+.vikram01{
+    display: flex;
+    margin-top: 5rem;
+    gap: 29px;
+    justify-content: center;
+    align-items: center;
+}
+.contents{
+    max-width: 500px;
+}
+.goToBack{
+    height: 100px;
+    width: 100px;
+    margin-top: 2rem;
+    margin-left: 5.5rem;
+}
