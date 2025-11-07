@@ -9,7 +9,7 @@ const home = () => {
       <div className="homes">
         <div className="home-logo">
         <div><img height={70} src={logo} alt="" /></div>
-        <div className='home-title'>PalyBeat</div>
+        <div className='home-title'>PalyBeat.</div>
         </div>
       </div>
       <div className="center">
